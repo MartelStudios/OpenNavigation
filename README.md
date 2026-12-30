@@ -1,5 +1,10 @@
 # OpenNavigation
 
+> [!IMPORTANT]
+> OpenNavigation now lives in the [OpenQuests repository](https://github.com/MartelStudios/OpenQuests/tree/main/navigation),
+> with its full history. This repository is archived: report issues and open pull requests over there.
+> The documentation is at [docs.martelstudios.net](https://docs.martelstudios.net/opennavigation/getting-started/).
+
 User interface navigation for Hytale. A player stands on a **route**; routes remember what they came
 from, so going back is reading that history rather than rebuilding it.
 
