@@ -1,7 +1,7 @@
 # OpenNavigation
 
 > [!IMPORTANT]
-> OpenNavigation now lives in the [OpenQuests repository](https://github.com/MartelStudios/OpenQuests/tree/main/navigation),
+> OpenNavigation now lives in the [OpenSeries repository](https://github.com/MartelStudios/OpenSeries/tree/main/navigation),
 > with its full history. This repository is archived: report issues and open pull requests over there.
 > The documentation is at [docs.martelstudios.net](https://docs.martelstudios.net/opennavigation/getting-started/).
 
